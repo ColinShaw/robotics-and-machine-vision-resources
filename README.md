@@ -156,6 +156,8 @@ field.  There are also articles and useful links.
 
   * [The open online robotics education resource](https://robotacademy.net.au)
 
+  * [BotsTest](https://botstest.com/) - [Robot perception calibration guide](https://botstest.com/roadmaps/build/robot-sensors-calibration/) covering geometry, timing, and a verification log.
+
   * [Computer Vision for Autonomous Vehicles: Problems, Datasets and State-of-the-Art](http://www.cvlibs.net/projects/autonomous_vision_survey/)
 
   * [MANIPULABILITY ELLIPSOIDS IN ROBOTICS](https://engineerjau.wordpress.com/2013/05/04/advanced-robotics-manipulability-ellipsoids/)
